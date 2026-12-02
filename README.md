@@ -41,6 +41,12 @@ The project uses sales figures published by Nintendo Investor Relations.
 - Nintendo's fiscal year starts in April. FY27/Q2 was calculated as the six-month figure minus FY27/Q1.
 - Validation: the six quarters add up to 26.35 million units, matching Nintendo's official life-to-date total.
 
+### Dataset 4: Launch Comparison (Switch vs. Switch 2)
+
+- File: `data/raw/launch_comparison_hardware.csv`
+- Hardware sales of both consoles in their first 6 quarters after launch, aligned by quarter since launch
+- Switch figures are taken from reports citing Nintendo's earnings releases (2017–2018)
+
 ## Tools & Technologies
 
 - **Python** – programming language
@@ -91,7 +97,15 @@ Mario Kart is the best-selling listed game on all three platforms.
 - The highest sales were in **Oct–Dec 2025** (7.01 million units), the holiday quarter, even higher than the launch quarter.
 - The lowest sales were in **Jan–Mar 2026** (2.49 million units), right after the holiday season.
 - In Jul–Sep 2026, sales were 2.67 million units, compared to 4.54 million one year earlier.
-  
+
+### 4. Launch Comparison: Switch vs. Switch 2
+
+![Cumulative hardware sales after launch](reports/figures/launch_comparison_cumulative.png)
+
+- Both consoles are compared by **quarter since launch**, not by calendar date, so each had the same amount of time on the market.
+- The Switch 2 sold more consoles than the Switch in **5 of the first 6 quarters**. The exception is quarter 4, the Switch's holiday quarter (the Switch 2's holiday quarter was quarter 3).
+- After 6 quarters, the Switch 2 reached **26.35 million** units, compared to **19.68 million** for the Switch.
+
 ## Methodology
 
 1. Collected sales figures from Nintendo's official Investor Relations website.
@@ -103,11 +117,11 @@ Mario Kart is the best-selling listed game on all three platforms.
 7. Created visualizations using matplotlib.
 
 ## Project Structure
-
 ```text
 nintendo-data-analysis/
 ├── data/
 │   ├── raw/
+│   │   ├── launch_comparison_hardware.csv
 │   │   ├── nintendo_lifetime_sales.csv
 │   │   ├── nintendo_top_titles.csv
 │   │   └── switch2_quarterly_hardware.csv
@@ -116,9 +130,12 @@ nintendo-data-analysis/
 │   ├── 00_pandas_practice.ipynb
 │   ├── 01_data_overview.ipynb
 │   ├── 02_top_selling_titles.ipynb
-│   └── 03_quarterly_sales.ipynb
+│   ├── 03_quarterly_sales.ipynb
+│   └── 04_launch_comparison.ipynb
 ├── reports/
 │   └── figures/
+│       ├── launch_comparison_cumulative.png
+│       ├── launch_comparison_hardware.png
 │       ├── software_hardware_ratio.png
 │       ├── switch2_quarterly_hardware.png
 │       └── top_selling_games.png
@@ -164,10 +181,10 @@ Open the notebooks in VS Code or Jupyter and run the cells.
 
 ## Future Improvements
 
-- Collect quarterly sales data for the original Switch, Wii U and Wii.
-- Compare console performance after the same number of quarters since launch.
+- Extend the launch comparison to the Wii U and Wii.
+- Verify the Switch quarterly figures against Nintendo's original earnings release PDFs.
 - Explore regional sales data.
-- Expand the analysis to additional Nintendo games and platforms.
+- Calculate the share of the holiday quarter in yearly sales.
 
 ## License
 
