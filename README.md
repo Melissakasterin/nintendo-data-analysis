@@ -1,4 +1,4 @@
-# Nintendo Data Analysis
+# Nintendo Sales Analysis: Switch 2 vs. Switch
 
 An exploratory data analysis of Nintendo hardware and software sales using Python, pandas and matplotlib.
 
