@@ -37,7 +37,7 @@ The project uses sales figures published by Nintendo Investor Relations.
 
 - File: `data/raw/switch2_quarterly_hardware.csv`
 - Switch 2 hardware sales per quarter since launch (Apr–Jun 2025 to Jul–Sep 2026)
-- Source: Nintendo earnings releases and presentations
+- Source: Nintendo earnings releases (verified, see `data/raw/source_log.csv`)
 - Nintendo's fiscal year starts in April. FY27/Q2 was calculated as the six-month figure minus FY27/Q1.
 - Validation: the six quarters add up to 26.35 million units, matching Nintendo's official life-to-date total.
 
@@ -45,7 +45,8 @@ The project uses sales figures published by Nintendo Investor Relations.
 
 - File: `data/raw/launch_comparison_hardware.csv`
 - Hardware sales of both consoles in their first 6 quarters after launch, aligned by quarter since launch
-- Switch figures are taken from reports citing Nintendo's earnings releases (2017–2018)
+- All figures were verified against Nintendo's original earnings releases; see `data/raw/source_log.csv`
+- Quarterly values are derived from fiscal year-to-date figures: the first quarter of each fiscal year is taken as reported, later quarters are the difference between consecutive year-to-date figures. The same method is used for both consoles.
 
 ## Tools & Technologies
 
@@ -104,7 +105,7 @@ Mario Kart is the best-selling listed game on all three platforms.
 
 - Both consoles are compared by **quarter since launch**, not by calendar date, so each had the same amount of time on the market.
 - The Switch 2 sold more consoles than the Switch in **5 of the first 6 quarters**. The exception is quarter 4, the Switch's holiday quarter (the Switch 2's holiday quarter was quarter 3).
-- After 6 quarters, the Switch 2 reached **26.35 million** units, compared to **19.68 million** for the Switch.
+- After 6 quarters, the Switch 2 reached **26.35 million** units, compared to **19.67 million** for the Switch.
 
 ## Methodology
 
@@ -124,6 +125,7 @@ nintendo-data-analysis/
 │   │   ├── launch_comparison_hardware.csv
 │   │   ├── nintendo_lifetime_sales.csv
 │   │   ├── nintendo_top_titles.csv
+│   │   ├── source_log.csv
 │   │   └── switch2_quarterly_hardware.csv
 │   └── README.md
 ├── notebooks/
@@ -153,7 +155,7 @@ nintendo-data-analysis/
 - Software figures include games **bundled** with hardware. For example, Mario Kart World was sold in a bundle with the Switch 2, which increases its sales figure.
 - The top-five comparison includes only three platforms and five selected titles per platform. The Wii is not included because Nintendo does not publish a top-selling titles list for it.
 - Some titles have special reporting notes, e.g. Pokémon Pokopia only includes units sold outside Japan.
-
+- Nintendo rounds each reported figure to 10,000 units separately. Quarterly values derived from year-to-date figures can therefore differ by 0.01 million from values derived from life-to-date totals (e.g. Jul–Sep 2017: 2.92 vs. 2.93), and cumulative sums can differ from official life-to-date totals by 0.01 million at single points (e.g. Dec 2017: 14.87 vs. 14.86).
 
 ## How to Run
 
@@ -182,7 +184,6 @@ Open the notebooks in VS Code or Jupyter and run the cells.
 ## Future Improvements
 
 - Extend the launch comparison to the Wii U and Wii.
-- Verify the Switch quarterly figures against Nintendo's original earnings release PDFs.
 - Explore regional sales data.
 - Calculate the share of the holiday quarter in yearly sales.
 

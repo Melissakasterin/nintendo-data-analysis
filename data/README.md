@@ -43,4 +43,4 @@ https://www.nintendo.co.jp/ir/en/
 | platform | text | Name of the Nintendo console platform being compared | – |
 | quarter_since_launch | number | Quarter counted from launch (1 = launch quarter); aligns both consoles so they can be compared over the same time on the market | – |
 | months | text | Calendar months covered by the quarter (e.g. Jan-Mar 2017) | – |
-| hardware_million | number | Hardware units shipped in this quarter only, not cumulative. Switch figures are taken from reports citing Nintendo's earnings releases | million units |
+| hardware_million | number | Hardware units shipped in this quarter only, not cumulative. Derived from fiscal year-to-date figures in Nintendo's earnings releases (see source_log.csv) | million units |
