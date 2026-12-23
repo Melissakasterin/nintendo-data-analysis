@@ -6,6 +6,8 @@ All figures come from Nintendo's official Investor Relations publications. Each 
 
 ---
 
+**Interactive dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/melissa.kasterin/viz/nintendo_dashboard_17980656019720/NintendoDashboard)
+
 ## Key Findings
 
 | | Result |
@@ -170,7 +172,7 @@ The shares were calculated with SQL (SQLite), see [`top_titles_analysis.sql`](sq
 
 ## Tech Stack
 
-Python · pandas · matplotlib · SQL (SQLite) · Jupyter Notebook · Git / GitHub
+Python · pandas · matplotlib · SQL (SQLite) · Tableau Public · Jupyter Notebook · Git / GitHub
 
 ## How to Run
 
