@@ -142,6 +142,17 @@ The ratios are life-to-date. The Switch has been on the market since 2017, the S
 
 A Mario Kart title is the best-selling game on all three platforms. The combined values cover only the five listed titles per platform, not total software sales.
 
+#### Share of the top five in all software sales
+
+| Platform | Top five (millions) | All software (millions) | Share |
+|---|---:|---:|---:|
+| Switch 2 | 32.03 | 73.21 | 43.8% |
+| Wii U | 30.76 | 103.60 | 29.7% |
+| Switch | 226.47 | 1,593.87 | 14.2% |
+
+The top five games of the Switch sold far more units than those of the other two consoles, but they make up only 14.2% of all Switch software sales. On the Switch 2, the share is 43.8%, so sales are concentrated on a few big titles. One possible reason is that the Switch 2 has only been on the market since June 2025 and Mario Kart World was also sold in a bundle with the console.
+
+The shares were calculated with SQL (SQLite), see [`top_titles_analysis.sql`](sql/top_titles_analysis.sql). For the Wii U, the top titles are as of March 31, 2026, while total software sales are as of September 30, 2026.
 ---
 
 ## Limitations
@@ -159,7 +170,7 @@ A Mario Kart title is the best-selling game on all three platforms. The combined
 
 ## Tech Stack
 
-Python · pandas · matplotlib · Jupyter Notebook · Git / GitHub
+Python · pandas · matplotlib · SQL (SQLite) · Jupyter Notebook · Git / GitHub
 
 ## How to Run
 
@@ -187,6 +198,7 @@ nintendo-data-analysis/
 │   │   ├── nintendo_top_titles.csv
 │   │   ├── source_log.csv
 │   │   └── switch2_quarterly_hardware.csv
+│   ├── nintendo.db            # SQLite database for the SQL queries
 │   └── README.md              # data dictionary
 ├── notebooks/
 │   ├── 00_pandas_practice.ipynb
@@ -196,6 +208,8 @@ nintendo-data-analysis/
 │   └── 04_launch_comparison.ipynb
 ├── reports/
 │   └── figures/               # charts used in this README
+├── sql/
+│   └── top_titles_analysis.sql
 ├── .gitignore
 ├── LICENSE
 ├── README.md
